@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&display=swap');
+
+/* ===========================
+   QUANTUM DESIGN SYSTEM — LIGHT
+   =========================== */
+
+:root {
+  /* Core palette – Light Quantum */
+  --q-bg:          #f0f4ff;
+  --q-surface:     #ffffff;
+  --q-surface2:    #f7f9ff;
+  --q-border:      #e2e8ff;
+  --q-border-soft: rgba(100,120,255,0.1);
+
+  /* Brand */
+  --q-primary:     #5b5ef6;
+  --q-primary-rgb: 91,94,246;
+  --q-secondary:   #a855f7;
+  --q-accent:      #06b6d4;
+  --q-pink:        #ec4899;
+  --q-green:       #10b981;
+  --q-amber:       #f59e0b;
+  --q-red:         #ef4444;
+
+  /* Gradients */
+  --q-grad-main:   linear-gradient(135deg, #5b5ef6 0%, #a855f7 100%);
+  --q-grad-cta:    linear-gradient(135deg, #6366f1 0%, #8b5cf6 50%, #a855f7 100%);
+  --q-grad-correct:linear-gradient(135deg, #10b981, #34d399);
+  --q-grad-wrong:  linear-gradient(135deg, #ef4444, #f87171);
+
+  /* Text */
+  --q-text:        #1e1b4b;
+  --q-text-muted:  #6b7280;
+  --q-text-light:  #9ca3af;
+
+  /* Shadows */
+  --q-shadow-sm:   0 2px 8px rgba(91,94,246,0.08);
+  --q-shadow-md:   0 8px 24px rgba(91,94,246,0.14);
+  --q-shadow-lg:   0 20px 60px rgba(91,94,246,0.18);
+  --q-shadow-card: 0 4px 24px rgba(100,110,255,0.1), 0 1px 2px rgba(0,0,0,0.04);
+
+  /* Radii */
+  --q-radius-sm:   12px;
+  --q-radius-md:   20px;
+  --q-radius-lg:   28px;
+  --q-radius-xl:   40px;
+  --q-radius-full: 9999px;
+
+  /* Motion */
+  --q-ease:        cubic-bezier(0.34, 1.56, 0.64, 1);
+  --q-ease-out:    cubic-bezier(0.0, 0.0, 0.2, 1);
+  --q-ease-in-out: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* UI Dark Mode (v5.2) */
+  --q-bg-dark:      #0f172a;
+  --q-surface-dark: #1e293b;
+  --q-text-dark:    #f8fafc;
+  --q-border-dark:  #334155;
+
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+  font-size: 16px;
+  color: var(--q-text);
+  background: var(--q-bg);
+  transition: background 0.3s ease, color 0.3s ease;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+:root.dark {
+  --q-bg:          var(--q-bg-dark);
+  --q-surface:     var(--q-surface-dark);
+  --q-surface2:    #0f172a;
+  --q-text:        var(--q-text-dark);
+  --q-text-muted:  #94a3b8;
+  --q-border:      var(--q-border-dark);
+  --q-shadow-md:   0 8px 32px rgba(0,0,0,0.4);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+html, body {
+  height: 100%;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+body {
+  background: var(--q-bg);
+  color: var(--q-text);
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--q-border); border-radius: 99px; }
+
+/* Button reset */
+button { font-family: inherit; cursor: pointer; border: none; background: none; }
+
+/* Input/select reset */
+select, input { font-family: inherit; }
